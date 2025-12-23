@@ -1,0 +1,63 @@
+@media screen and (max-width: 768px) {
+    .navbar .logo img {
+        width: 20%;
+    }
+
+    .nav-list {
+        justify-content: end;
+    }
+
+    .nav-list ul {
+        display: none;
+    }
+
+    .nav-list .icon {
+        display: inline;
+        font-size: 1.2rem;
+    }
+
+    .navbar .contact-btn button {
+        padding: 3% 12%;
+    }
+
+    .our-team {
+        justify-content: start;
+    }
+
+    .about {
+        width: 90%;
+        padding-left: 2%;
+        position: relative;
+    }
+
+    .image {
+        width: 50%;
+        height: 0%;
+        position: absolute;
+        bottom: 26%;
+        right: 0%;
+    }
+
+    .image img {
+        width: 70%;
+        left: 0;
+    }
+
+    .our-people {
+        height: 150vh;
+    }
+
+    .people {
+        width: 90%;
+        height: 90vh;
+    }
+
+    .amazing-team {
+        margin-top: 10%;
+    }
+
+    .container {
+        margin-top: 8%;
+        grid-template-columns: 30% 30% 30%;
+    }
+}
